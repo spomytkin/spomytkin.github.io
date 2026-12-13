@@ -539,6 +539,14 @@ a {
     right: 56px;
 }
 
+.orbit-five {
+    border-radius: 18px;
+    left: 18px;
+    max-width: 190px;
+    text-align: center;
+    top: 150px;
+}
+
 .hero-facts {
     display: grid;
     gap: 14px;
@@ -1111,6 +1119,12 @@ a {
         top: 150px;
     }
 
+    .orbit-five {
+        left: 10px;
+        max-width: 150px;
+        top: 138px;
+    }
+
     .orbit-three {
         bottom: 78px;
         left: 16px;
@@ -1175,6 +1189,11 @@ a {
 
     .orbit-two {
         top: 120px;
+    }
+
+    .orbit-five {
+        max-width: 132px;
+        top: 108px;
     }
 
     .fact-card {
