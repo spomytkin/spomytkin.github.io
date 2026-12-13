@@ -467,6 +467,7 @@ a {
     height: 180px;
     justify-content: center;
     left: 50%;
+    overflow: hidden;
     position: absolute;
     text-align: center;
     top: 46%;
@@ -476,6 +477,7 @@ a {
 }
 
 .profile-photo {
+    border-radius: 50%;
     display: block;
     height: 100%;
     object-fit: cover;
