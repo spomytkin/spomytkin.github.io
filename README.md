@@ -14,7 +14,6 @@ Personal site for Sergey Pomytkin, based on the structure of `shep-engineering.g
 - Finance and telecom delivery experience (Citi, DTCC)
 - Open source projects:
   - OKF Runtime, FIBO-to-OKF converter, and FIBO OKF bundles
-  - Agent skills: FantLab Backup, Time-Aware Rating
   - JavaPetStoreMicroservices
   - SecureCoding VM
   - UbuntuVM for AI-Goat
